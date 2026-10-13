@@ -1,4 +1,4 @@
-# Boris Davydov (dpsmpx DP, dearpixel)
+# dpsmpx (DP, dearpixel)
 
 **C++ / Python · Systems · Procedural Worlds · AI-Native Engineering**
 
