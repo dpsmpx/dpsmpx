@@ -41,4 +41,4 @@ AI is an engineering tool: it helps accelerate research, implementation and test
 
 ## Links
 
-[LinkedIn](https://www.linkedin.com/in/boris-davydov-278527414) · [VK](https://vk.ru/dpsmpx)
+[LinkedIn](https://www.linkedin.com/in/boris-davydov-278527414) · [VK](https://vk.ru/dpsmpx) [Telegram](t.me/dpsmpx)
