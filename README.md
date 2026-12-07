@@ -1,71 +1,44 @@
-# dpsmpx (DP, dearpixel)
+# dpsmpx (DP / dearpixel)
 
-**C++ / Python · Systems · Procedural Worlds · AI-Native Engineering**
+**Independent software developer · Native software · AI-assisted engineering · Game technology**
 
-Independent developer building native game technology, systems-driven games, programming tools, and AI-assisted engineering workflows.
+I design and build software across Android, desktop and Linux environments, from everyday applications and developer tools to programming languages, knowledge systems and games.
 
-My work focuses on:
+My long-term goal is to create a cohesive ecosystem of reliable, efficient and reusable software that helps people learn, create, work and develop technology independently.
 
-- systems architecture
-- procedural generation
-- deterministic simulation
-- native C++ development
-- 3D graphics and Vulkan
-- developer tooling and verification
-- AI-native software engineering
+## Areas of interest
 
-## What I'm Building
+- **Software engineering & systems** — architecture, native and cross-platform development, programming languages, compilers and reusable infrastructure.
+- **Artificial intelligence & automation** — AI-assisted development, agent workflows, local AI, automated testing and verification.
+- **Knowledge & learning** — personal knowledge management, explainable reasoning, evidence-based learning and productivity tools.
+- **Android & desktop applications** — practical, lightweight, local-first software with configurable interfaces and user control.
+- **Games & simulation** — game engines, procedural worlds, physics, real-time graphics, and the preservation and modernization of classic games.
 
-### Native Game Technology
+## Selected public projects
 
-I am developing a native technology stack for systems-driven 3D games, with a focus on procedural worlds, deterministic simulation, Vulkan rendering, performance, and large-scale AI-assisted development.
+| Project | Focus |
+| --- | --- |
+| [DP Knowledge System](https://github.com/dpsmpx/DP_Knowledge_System) | Local-first knowledge management and explainable reasoning. |
+| [DPlearn](https://github.com/dpsmpx/DPlearn) | Personal learning based on demonstrable competencies and evidence. |
+| [DP Launcher](https://github.com/dpsmpx/DP_Launcher) | Lightweight, customizable Android launcher. |
+| [Crafty Vehicles](https://github.com/dpsmpx/Crafty_Wehicles) | 3D engineering sandbox and vehicle simulation. |
+| [Gravity Defied — Android fork](https://github.com/dpsmpx/gravitydefied) | Community-driven modernization of a classic mobile game. |
+| [Termux Setup](https://github.com/dpsmpx/dp_termux_setup) | Modular development environment and tooling for Android. |
 
-### Procedural & Simulation Systems
+These are a selection of ongoing projects and experiments, not a complete portfolio.
 
-I build systems where worlds, entities, environments, and behaviors are generated and simulated rather than assembled entirely by hand.
+## Engineering philosophy
 
-### AI-Native Engineering
+**Architecture → Implementation → Verification → Measurement → Iteration**
 
-I use AI agents as part of the engineering process for implementation, analysis, testing, auditing, and documentation.
+I value clear specifications, deterministic behavior where appropriate, reproducible builds, measurable performance, privacy, maintainability and honest reporting of limitations.
 
-The goal is not simply to generate more code, but to build development systems where large amounts of AI-assisted work remain observable, verifiable, and maintainable.
+AI is an engineering tool: it helps accelerate research, implementation and testing, while architecture, priorities and final decisions remain under human control.
 
-## Open Source
+## Technology
 
-### [Andors-Love](https://github.com/dpsmpx/Andors-Love)
-
-A C++ turn-based RPG project exploring reusable game logic, combat, quests, dialogue, equipment systems, and both terminal and SDL interfaces.
-
-## Development Philosophy
-
-**Architecture → Implementation → Verification → Measurement → Audit**
-
-I prefer:
-
-- explicit architecture and constraints
-- deterministic behavior
-- small, reviewable changes
-- automated verification
-- reproducible builds
-- continuous auditing
-- measurable engineering decisions
-- controlled AI-generated changes
-
-AI helps me scale implementation and analysis.  
-Architecture and final engineering decisions remain under human control.
-
-## Technologies
-
-`C++` `C++20` `Python` `Vulkan` `SDL3` `Android NDK` `Linux` `Git` `GitHub`
-
-## Direction
-
-My long-term goal is to build reusable technology for independent native software development:
-
-**Languages → Systems → Games → Tools → Future Products**
+`C++` · `Python` · `Java` · `Android SDK / NDK` · `Vulkan` · `OpenGL ES` · `SDL` · `Linux` · `Git` · `CI/CD`
 
 ## Links
 
-[LinkedIn](https://www.linkedin.com/in/boris-davydov-278527414) ·
-[VK](https://vk.ru/dpsmpx) ·
-[Telegram DevLog](https://t.me/gh_3D_Voxel_OpenWorld_RPG)
+[LinkedIn](https://www.linkedin.com/in/boris-davydov-278527414) · [VK](https://vk.ru/dpsmpx)
